@@ -80,9 +80,12 @@ I'm a **Computer Science Engineering student** interested in software developmen
 
 <div align="center">
 
-### 🚀 My Projects
 
-*Explore my work and development journey.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=65&section=header&text=FEATURED%20PROJECTS&fontSize=24&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+
+<div align="center">
+
+*Explore my projects, experiments and development journey.*
 
 </div>
 
@@ -90,16 +93,12 @@ I'm a **Computer Science Engineering student** interested in software developmen
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏟️ TurfBook</h3>
+<h3>🤖 AIClear – SIH</h3>
 
-Turf booking application with slot availability, booking management and reminder functionality.
+AI-powered project developed for Smart India Hackathon.
 
-**Technologies**
-
-React · FastAPI · PostgreSQL
-
-<a href="https://github.com/Mithuna28/TurfBook">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Mithuna28/AIClear-SIH">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -107,14 +106,10 @@ React · FastAPI · PostgreSQL
 
 <h3>🛍️ ShopVision AI</h3>
 
-AI-powered product analysis application.
-
-**Technologies**
-
-Python · FastAPI · React
+AI-powered product analysis project.
 
 <a href="https://github.com/Mithuna28/shopvision-ai">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -123,31 +118,23 @@ Python · FastAPI · React
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 Portfolio</h3>
+<h3>🎬 AI Video Repurposer</h3>
 
-Personal portfolio website showcasing web development work.
+Paper based on AI Video Repurposer.
 
-**Technology**
-
-HTML
-
-<a href="https://github.com/Mithuna28/Portfolio-">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Mithuna28/Paper_based_on_AI_Video_Repurposer">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🛒 Stationery Mart</h3>
+<h3>🧠 MENTOR AI</h3>
 
-Stationery-related web development project.
+AI-based mentor project.
 
-**Technology**
-
-HTML
-
-<a href="https://github.com/Mithuna28/Stationery-Mart">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Mithuna28/MENTOR_AI">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -156,71 +143,78 @@ HTML
 <tr>
 <td width="50%" valign="top">
 
-<h3>⚡ Blinkit Clone</h3>
+<h3>🎓 UniVerge</h3>
 
-Frontend project inspired by an online quick-commerce shopping platform.
+Student Alumni Bridge Platform.
 
-**Technology**
-
-HTML
-
-<a href="https://github.com/Mithuna28/Blinkit-clone">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Mithuna28/UniVerge-Student-Alumni-Bridge-Platform">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-<td width="50%" valign="top">
-
-<h3>🎡 Amusement Park Booking System</h3>
-
-Web development project for amusement park booking.
-
-**Technology**
-
-HTML
-
-<a href="https://github.com/Mithuna28/amusement-park-booking-system">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3>📚 PEP Training</h3>
 
-Training and practice repository.
-
-**Technology**
-
-HTML
+Training and development practice repository.
 
 <a href="https://github.com/Mithuna28/Pep-training">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🛒 Blinkit Clone</h3>
+
+Frontend shopping platform clone.
+
+<a href="https://github.com/Mithuna28/Blinkit-clone">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎓 UniVerge Student Alumni Bridge Platform</h3>
+<h3>🎡 Amusement Park Booking</h3>
 
-Student and alumni platform project.
+Amusement park booking system.
 
-**Technology**
+<a href="https://github.com/Mithuna28/amusement-park-booking-system">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-Python
+</td>
+</tr>
 
-<a href="https://github.com/Mithuna28/UniVerge-Student-Alumni-Bridge-Platform">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<tr>
+<td width="50%" valign="top">
+
+<h3>✏️ Stationery Mart</h3>
+
+Stationery shopping web project.
+
+<a href="https://github.com/Mithuna28/Stationery-Mart">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🌐 Portfolio</h3>
+
+Personal portfolio website.
+
+<a href="https://github.com/Mithuna28/Portfolio-">
+<img src="https://img.shields.io/badge/Explore%20Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
 </table>
-
-<br/>
 
 <!-- ================= CURRENTLY EXPLORING ================= -->
 

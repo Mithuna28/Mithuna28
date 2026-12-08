@@ -1,13 +1,11 @@
 
-<!-- ================================================== -->
-<!--                 MIDNIGHT HEADER                    -->
-<!-- ================================================== -->
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,35:1E1B4B,70:312E81,100:6366F1&height=210&section=header&text=Mithuna%20Veni&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer&descSize=18&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1500&color=A5B4FC&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Backend+Applications;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1500&color=A5B4FC&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Backend+Applications;Turning+Ideas+Into+Reality"/>
 
 <br/>
 
@@ -23,11 +21,9 @@
 
 <br/>
 
-<!-- ================================================== -->
-<!--                    ABOUT ME                        -->
-<!-- ================================================== -->
+<!-- ================= ABOUT ME ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=01%20%2F%20ABOUT%20ME&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=ABOUT%20ME&fontSize=22&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
 
 <br/>
 
@@ -48,11 +44,9 @@ I'm a **Computer Science Engineering student** interested in software developmen
 
 <br/>
 
-<!-- ================================================== -->
-<!--                   TECH STACK                       -->
-<!-- ================================================== -->
+<!-- ================= TECH STACK ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=02%20%2F%20TECH%20STACK&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=TECH%20STACK&fontSize=22&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
 
 <br/>
 
@@ -60,31 +54,37 @@ I'm a **Computer Science Engineering student** interested in software developmen
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
 
 <br/><br/>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express&theme=dark"/>
 
 <br/><br/>
 
 ### 🗄️ Database & Tools
 
-<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark"/>
 
 </div>
 
 <br/>
 
-<!-- ================================================== -->
-<!--                  PROJECTS                          -->
-<!-- ================================================== -->
+<!-- ================= PROJECTS ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=03%20%2F%20FEATURED%20PROJECTS&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
 
 <br/>
+
+<div align="center">
+
+### 🚀 My Projects
+
+*Explore my work and development journey.*
+
+</div>
 
 <table>
 <tr>
@@ -92,37 +92,127 @@ I'm a **Computer Science Engineering student** interested in software developmen
 
 <h3>🏟️ TurfBook</h3>
 
-A turf booking web application with booking management, availability checking and browser push reminder functionality.
+Turf booking application with slot availability, booking management and reminder functionality.
 
 **Technologies**
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-
-<br/><br/>
+React · FastAPI · PostgreSQL
 
 <a href="https://github.com/Mithuna28/TurfBook">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3>🛍️ ShopVision AI</h3>
 
-An AI-powered product analysis application designed to explore intelligent product understanding and computer vision.
+AI-powered product analysis application.
 
 **Technologies**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-
-<br/><br/>
+Python · FastAPI · React
 
 <a href="https://github.com/Mithuna28/shopvision-ai">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🌐 Portfolio</h3>
+
+Personal portfolio website showcasing web development work.
+
+**Technology**
+
+HTML
+
+<a href="https://github.com/Mithuna28/Portfolio-">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🛒 Stationery Mart</h3>
+
+Stationery-related web development project.
+
+**Technology**
+
+HTML
+
+<a href="https://github.com/Mithuna28/Stationery-Mart">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>⚡ Blinkit Clone</h3>
+
+Frontend project inspired by an online quick-commerce shopping platform.
+
+**Technology**
+
+HTML
+
+<a href="https://github.com/Mithuna28/Blinkit-clone">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎡 Amusement Park Booking System</h3>
+
+Web development project for amusement park booking.
+
+**Technology**
+
+HTML
+
+<a href="https://github.com/Mithuna28/amusement-park-booking-system">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>📚 PEP Training</h3>
+
+Training and practice repository.
+
+**Technology**
+
+HTML
+
+<a href="https://github.com/Mithuna28/Pep-training">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎓 UniVerge Student Alumni Bridge Platform</h3>
+
+Student and alumni platform project.
+
+**Technology**
+
+Python
+
+<a href="https://github.com/Mithuna28/UniVerge-Student-Alumni-Bridge-Platform">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -132,49 +222,9 @@ An AI-powered product analysis application designed to explore intelligent produ
 
 <br/>
 
-<!-- ================================================== -->
-<!--                 GITHUB STATISTICS                   -->
-<!-- ================================================== -->
+<!-- ================= CURRENTLY EXPLORING ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=04%20%2F%20GITHUB%20STATISTICS&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mithuna28&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mithuna28&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Mithuna28&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<!-- ================================================== -->
-<!--                 ACTIVITY GRAPH                      -->
-<!-- ================================================== -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=05%20%2F%20CODING%20ACTIVITY&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mithuna28&bg_color=0d1117&color=A5B4FC&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
-
-</div>
-
-<br/>
-
-<!-- ================================================== -->
-<!--                  CURRENT FOCUS                      -->
-<!-- ================================================== -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=06%20%2F%20CURRENTLY%20EXPLORING&fontSize=20&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=CURRENTLY%20EXPLORING&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
 
 <br/>
 
@@ -219,11 +269,9 @@ An AI-powered product analysis application designed to explore intelligent produ
 
 <br/>
 
-<!-- ================================================== -->
-<!--                     CONNECT                         -->
-<!-- ================================================== -->
+<!-- ================= CONNECT ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=07%20%2F%20LET'S%20CONNECT&fontSize=21&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=55&section=header&text=LET'S%20CONNECT&fontSize=22&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
 
 <br/>
 
@@ -237,15 +285,7 @@ An AI-powered product analysis application designed to explore intelligent produ
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</div>
-
-<br/>
-
-<!-- ================================================== -->
-<!--                      FOOTER                         -->
-<!-- ================================================== -->
-
-<div align="center">
+<br/><br/>
 
 ### ✨ Building. Learning. Growing.
 
